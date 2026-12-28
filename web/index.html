@@ -10,6 +10,9 @@
     <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
+    <script>
+      if (new URLSearchParams(location.search).has('embed')) document.body.classList.add('embed')
+    </script>
     <aside id="library">
       <header>
         <h1>3D Exercises</h1>
@@ -20,7 +23,7 @@
       <ul id="list"></ul>
     </aside>
     <main>
-      <canvas id="stage" aria-label="3D exercise. Drag to turn, scroll to zoom."></canvas>
+      <div id="view"><canvas id="stage" aria-label="3D exercise. Drag to turn, scroll to zoom."></canvas></div>
       <div id="top">
         <div>
           <h2 id="name"></h2>
